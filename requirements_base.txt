@@ -1,0 +1,14 @@
+polars
+matplotlib
+pillow
+pyyaml
+requests
+scipy
+tqdm
+psutil
+py-cpuinfo
+scikit-image
+python-bidi
+shapely
+pyclipper
+ninja

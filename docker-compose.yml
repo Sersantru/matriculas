@@ -1,0 +1,20 @@
+services:
+  alpr-yolo-ocr:
+    container_name: alpr-yolo-ocr
+    build: .
+    image: detector-matriculas
+    restart: unless-stopped
+    
+    # Red y Puertos
+    ports:
+      - "8181:8181"
+    
+    # Configuración de Hardware (GPU Passthrough)
+    runtime: nvidia
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
