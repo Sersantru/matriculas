@@ -6,6 +6,10 @@ from ultralytics import YOLO
 import threading
 import time
 
+import easyocr
+import torch
+import gc
+
 app = Flask(__name__)
 
 CAMERA_URL = "http://192.168.150.244:8123/video"
@@ -58,6 +62,7 @@ def index():
     # Flask busca automáticamente index.html en la carpeta "templates"
     # y le inyecta la variable CAMERA_URL
     return render_template('index.html', url_camara=CAMERA_URL)
+
 
 @app.route('/coordenadas')
 def coordenadas():

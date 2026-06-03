@@ -2,17 +2,10 @@
 # ANTES: 
 # FROM dustynv/onnxruntime:r35.3.1
 # AHORA:
-# FROM dustynv/pytorch:r35.3.1
-# Para Jetson Xavier NX (JetPack 5.0.2)
-# PROBAMOS CON ESTA IMAGEN
-# FROM nvcr.io/nvidia/l4t-pytorch:r35.3.1-py3
-
-# Esta es una imagen de Dustin Franklin, pre-configurada con PyTorch y CUDA
-# FROM dustynv/pytorch:r35.4.1
 
 # Esta es una imagen de Dustin Franklin, pre-configurada con PyTorch y CUDA
 FROM dustynv/pytorch:2.1-r35.3.1 
-
+# Necesita tener en la jetson la API Key metida
 
 # Evitar buffers de Python
 ENV PYTHONDONTWRITEBYTECODE=1
